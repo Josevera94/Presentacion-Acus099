@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+venv/
+node_modules/
+*.log
+.idea/
+.vscode/
+.DS_Store
+# Data and large media
+data/
+
+# macOS
+.DS_Store
+
+# Audio editor backups
+*.bak
+*.tmp
